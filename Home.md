@@ -13,16 +13,3 @@ Incluye también una función de chat de voz, videollamadas, chat de texto, para
   
 Puede pasar que una noche tus amigos sean mandarinas y decidan quedarse mimiendo con la novia haciendo cosas de adultos, esas cosas que por desgracia tu esta noche no podrás porque tu señora se encuentra en casita viendo la isla de las tentaciones, pero tranquilo, no desesperes, en la sección global player (nombre no definitivo)  
 podrás encontrar a mas gente que tu mismo dilema, donde podreís decidir si jugar juntitos unas carreras de GTA o bien juntaros para porque no  jugar unas cooperativas en Elden Ring donde sufrir y llorar al mismo tiempo cuando vayais a por Malenia.
-
-
-
-
-
-
-
-
-
-
-  
-
-
